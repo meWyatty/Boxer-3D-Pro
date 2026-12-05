@@ -39,6 +39,9 @@
 1. Перейдите в раздел **[Releases](../../releases/latest)**.
 2. Скачайте **`Boxer3DPro.exe`** для Windows (или **`.apk`** для Android).
 3. Запустите программу — установка не требуется. При выходе новых версий программа сама предложит обновиться через GitHub.
+---
+
+<img width="1043" height="610" alt="image" src="https://github.com/user-attachments/assets/4ca85c4d-dcdf-441f-95e4-32ad60bb1336" />
 
 ---
 
